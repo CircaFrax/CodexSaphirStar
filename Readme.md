@@ -2,7 +2,7 @@
   <img src="https://circafrax.github.io/assets/banniere.png" width="500">
 </p>
 
-# CodexOpaleStar v1.0.0 - La visionneuse image libre
+# CodexSaphirStar v1.0.0 - Le lecteur audio libre
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CircaFrax/CodexOpaleStar/main/assets/CodexSaphirStar_box.jpg" width="420">
