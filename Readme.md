@@ -29,7 +29,7 @@
 
 Les lecteurs communs disposent de centaines de boutons, d'options, de modes, intègrent des fonctions intrusives, tel la détection automatique de tout les media de votre environnement.
 CodexSaphirStar est sous licence CircaFrax, c'est a dire, c'est en local, c'est sur votre PC, ca n'appartiens pas a une mégastructure.
-n'est pas modifié a la suite d'une quelconque mise a jour, ne scanne pas automatiquement toute les images de vos supports connectés.
+n'est pas modifié a la suite d'une quelconque mise a jour, ne scanne pas automatiquement tout les fichiers de vos supports connectés.
 
 > Conçu pour les documents privés : particuliers, entreprises, associations.
 
