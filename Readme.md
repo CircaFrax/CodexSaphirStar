@@ -55,7 +55,7 @@ n'est pas modifié a la suite d'une quelconque mise a jour, ne scanne pas automa
 
 ## Aperçu bientôt
 <img src="assets/Screenshot_v1.0.0.png" width="700">
-*Interface affichage – Menu et info en bas, clic droit pour action rapide*
+*Interface lecture – Menu en onglets, visualisations rytmées*
 
 ### 📁 Contenu du Zip
 
